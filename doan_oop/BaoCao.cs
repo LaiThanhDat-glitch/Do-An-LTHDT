@@ -7,7 +7,7 @@ namespace doan_oop
     [Serializable]
     public class BaoCao : ISerializable
     {
-        private ThuVien tv;
+        private ThuVien tv; // Dependency _ phụ thuộc vào ThuVien để truy xuất dữ liệu thống kê
         public ThuVien TV { get { return tv; } set { tv = value; } }
 
         public BaoCao(ThuVien thuVien)

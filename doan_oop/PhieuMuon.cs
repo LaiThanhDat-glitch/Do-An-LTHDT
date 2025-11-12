@@ -15,7 +15,7 @@ namespace doan_oop
         private decimal tienPhat;
         private int rating;
         private bool daNopPhat;
-
+        // PhieuMuon có mối quan hệ kết hợp với DocGia - Association
         public string MaPhieu { get { return maPhieu; } set { maPhieu = value; } }
         public string MaSach { get { return maSach; } set { maSach = value; } }
         public string MaDocGia { get { return maDocGia; } set { maDocGia = value; } }

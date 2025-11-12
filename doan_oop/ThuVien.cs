@@ -10,6 +10,7 @@ namespace doan_oop
     [Serializable]
     public class ThuVien : ISerializable
     {
+        // Aggregation _ mối quan hệ “has-a”
         private List<NguoiDung> nguoiDungs;
         private List<Sach> saches;
         private List<PhieuMuon> phieuMuons;
@@ -100,6 +101,7 @@ namespace doan_oop
             return null;
         }
 
+        // Composition _ độc giả bị xóa khỏi hệ thống > toàn bộ các phiếu mượn liên quan đến độc giả đó cũng bị xóa theo,
         public bool XoaSachVaDuLieuLienQuan(string maSach)
         {
             Sach sach = TimSachTheoMa(maSach);

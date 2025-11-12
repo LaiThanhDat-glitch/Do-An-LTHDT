@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Windows.Forms;
 using System.Windows.Forms.DataVisualization.Charting;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.ProgressBar;
 
 namespace doan_oop
 {
@@ -60,7 +61,7 @@ namespace doan_oop
             // --------------------- Top sách ---------------------
             lstTopSach.Items.Clear();
             lstTopSach.HorizontalScrollbar = true;
-            lstTopSach.ScrollAlwaysVisible = true;
+            lstTopSach.ScrollAlwaysVisible = false;
 
             List<Sach> danhSachTop = bc.Top5SachDuocDanhGiaCaoNhat();
             if (danhSachTop == null || danhSachTop.Count == 0)
@@ -114,6 +115,7 @@ namespace doan_oop
                 area.AxisX.LabelStyle.Font = new Font("Segoe UI", 5F);
                 area.AxisY.LabelStyle.Font = new Font("Segoe UI", 5F);
                 area.AxisX.LabelStyle.Angle = 0;
+                area.AxisX.Interval = 1;
                 area.AxisX.Title = "";
                 area.AxisY.Title = "Số lượt mượn";
 

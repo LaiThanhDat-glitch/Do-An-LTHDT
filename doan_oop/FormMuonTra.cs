@@ -361,7 +361,7 @@ namespace doan_oop
             string line = lstPhieu.SelectedItem.ToString();
             if (line.StartsWith("Không tìm thấy")) return;
 
-            string maPhieu = line.Split('|')[0].Trim();
+            string maPhieu = line.Split('|')[0].Trim(); 
             PhieuMuon pm = thuVien.TimPhieuMuonTheoMa(maPhieu);
 
             if (pm == null)
